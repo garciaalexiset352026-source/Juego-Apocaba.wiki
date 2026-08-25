@@ -1,7 +1,7 @@
 # **PROYECTO FINAL – APOCABA**
 ## **1. INTRODUCCIÓN**
 **1.1 Objetivo**
-—---------------------------------------------------------------------------------------------------------------------------------------------------
+
 El objetivo del trabajo es desarrollar un videojuego de supervivencia en 2D ambientado en un mundo post apocalíptico, inspirado en la jugabilidad de Zombotron. El juego será desarrollado utilizando Java
 El jugador va a ser un militar retirado que está en un mundo post-apocalíptico que se entera que hay una cura en el obelisco para acabar con los zombies y su misión es llegar hacia ese mismo lugar para esparcirla desde la cima del obelisco y así propagar la cura. En el transcurso del viaje se irá encontrando con dificultades y deberá avanzar enfrentando zombies, superando obstáculos y derrotando a un jefe final para completar la historia. El proyecto aplicará conceptos de programación orientada a objetos, manejo de físicas, detección de colisiones y administración de recursos gráficos y sonoros.
 
@@ -35,7 +35,7 @@ El jugador avanzará por la Avenida 9 de Julio enfrentando la mayor cantidad de 
 En el último nivel, llegando al obelisco hay un silencio aterrador, ningún zombie cerca hasta que el personaje llega al destino. El jugador deberá derrotar al jefe final para ingresar al Obelisco y liberar la cura desde su cima, poniendo fin a la epidemia.
 
 ## **2. DESCRIPCIÓN DE LA PROPUESTA**
-—---------------------------------------------------------------------------------------------------------------------------------------------------
+
 El proyecto se desarrollará utilizando Java 17 junto con el framework Unit, que permitirá administrar gráficos, físicas, animaciones, sonidos y entradas del usuario.
 La propuesta toma como inspiración principal el juego Zombotron, incorporando una ambientación propia basada en escenarios emblemáticos de Buenos Aires y agregando nuevas mecánicas de exploración y progresión.
 
@@ -64,7 +64,7 @@ Es el enemigo más poderoso del juego. Inspirado de forma humorística en un bar
 **Idea de Interfaz.**
 
 ##**3. APORTES**
-—---------------------------------------------------------------------------------------------------------------------------------------------------
+
 El proyecto aportará una propuesta original al trasladar un videojuego de supervivencia a escenarios inspirados en la Ciudad Autónoma de Buenos Aires, incorporando una ambientación reconocible para el jugador.
 Además, el juego contará con una interfaz (HUD) donde se visualizarán:
 Barra de vida.
