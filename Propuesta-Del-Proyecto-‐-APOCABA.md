@@ -63,7 +63,7 @@ Es el enemigo más poderoso del juego. Inspirado de forma humorística en un bar
 
 **Idea de Interfaz.**
 
-#**3. APORTES**
+# **3. APORTES**
 
 El proyecto aportará una propuesta original al trasladar un videojuego de supervivencia a escenarios inspirados en la Ciudad Autónoma de Buenos Aires, incorporando una ambientación reconocible para el jugador.
 Además, el juego contará con una interfaz (HUD) donde se visualizarán:
